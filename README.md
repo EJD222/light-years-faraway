@@ -3,6 +3,8 @@
 <div align="center">
   <h1>Light-Years Faraway 👨‍🚀👩‍🚀</h1>
   <p>A space-themed desktop game about three astronauts finding their way back to Earth</p>
+<img src="SpaceGame/Resources/MainMenu.png" alt="Main menu" width="400">
+
 </div>
 
 <details>

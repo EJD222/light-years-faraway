@@ -78,6 +78,7 @@ It was my final project for the OOP10 course (BSIT, Year 2) at Angeles Universit
    );
    ```
 3. Open `Light-YearsFaraway.sln` in Visual Studio
+   - The project points to MySQL Connector/NET 8.0.31. If `MySql.Data` shows as missing, remove that reference and add your installed version
 4. If your MySQL login is not `root` with an empty password on port `3306`, change the connection string in `SpaceGame/DB.cs`
 5. Press **F5** to build and run
 

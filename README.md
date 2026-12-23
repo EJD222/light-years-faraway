@@ -118,4 +118,10 @@ EL-J Diaz: [@EJD222](https://github.com/EJD222)
 
 Project link: [https://github.com/EJD222/light-years-faraway](https://github.com/EJD222/light-years-faraway)
 
+## License and Disclaimer
+
+Copyright © Elmalia Jane S. Diaz. The source code is released under the [MIT License](LICENSE). The license covers the original code only, not third-party characters, names, artwork or other assets.
+
+This is a student project. Artwork, fonts and other third-party assets belong to their respective creators.
+
 <p align="right">(<a href="#readme-top">back to top</a>)</p>

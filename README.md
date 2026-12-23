@@ -42,6 +42,14 @@ It was my final project for the OOP10 course (BSIT, Year 2) at Angeles Universit
 ![Windows Forms](https://img.shields.io/badge/Windows_Forms-0078D4?style=for-the-badge)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
+| Area | Tools |
+|---|---|
+| Language | C# |
+| Platform | .NET Framework 4.7.2 |
+| User interface | Windows Forms |
+| Database | MySQL (XAMPP), MySQL Connector/NET |
+| IDE | Visual Studio |
+
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## Getting Started
